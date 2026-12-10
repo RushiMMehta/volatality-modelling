@@ -1,3 +1,12 @@
+> **Update (December 2026): follow-up studies and paper.** This repository now also contains the two follow-up studies that grew out of this engine, under [`studies/`](studies/). They replace the original variance-only evaluation with joint Value-at-Risk / Expected Shortfall forecasting, scored with the FZ0 loss and tested on stocks never used during development.
+>
+> | Folder | What it is | Key result |
+> |---|---|---|
+> | [`studies/fz-gate/`](studies/fz-gate/) | Neural gate over six risk models, trained on the FZ0 joint VaR/ES loss; pre-registered hold-out on 12 new NSE stocks | Gate does not beat equal weights or Taylor (2020) combinations; HAR is the only 10% MCS member |
+> | [`studies/har-anchored-tail-risk/`](studies/har-anchored-tail-risk/) | Pre-registered test on 27 never-used NSE stocks, plus the IEEE conference paper in [`paper/`](studies/har-anchored-tail-risk/paper/) | Gates without level control fail (DM −3.47, Holm p = 0.001); level control fixes most of it; HAR, equal weights and Taylor combinations tie |
+>
+> The original pipeline below is kept unchanged for reference. Its results were not re-run, and the follow-up studies supersede its conclusions. Each study has its own README with full results and instructions to reproduce them.
+
 # Adaptive Institutional Volatility Forecasting Engine: A Neural-Gated Ensemble Approach to EWMA, GARCH, EGARCH, and GJR-GARCH Volatility Forecasting
 
 An empirical quantitative finance and financial econometrics research framework implementing parametric volatility estimation, zero-lookahead walk-forward recursive forecasting, and a learned neural gating ensemble for daily conditional variance prediction across Indian equity indices and large-cap equities.

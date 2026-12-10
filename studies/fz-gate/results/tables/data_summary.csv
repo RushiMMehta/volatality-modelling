@@ -1,0 +1,9 @@
+asset,rows,flat_dropped,special_dropped,vix_filled,vix_missing,rows_after_corrections
+nifty50,2885,0,6,17,0,2885
+banknifty,2889,1,6,16,0,2889
+adanient,2890,6,8,17,0,2889
+tatasteel,2890,6,8,17,0,2890
+dlf,2887,9,8,17,0,2887
+hindunilvr,2890,6,8,17,0,2890
+nestleind,2890,6,8,17,0,2890
+sunpharma,2890,6,8,17,0,2890
